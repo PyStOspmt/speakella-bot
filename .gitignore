@@ -1,0 +1,9 @@
+node_modules/
+dist/
+drizzle/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+fix-kb*.mjs
+PLAN.md
